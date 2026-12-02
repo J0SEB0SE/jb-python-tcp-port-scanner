@@ -2,7 +2,7 @@
 
 A Python-based TCP Port Scanner developed using Python's built-in Socket library. This tool helps identify open TCP ports on a target IP address or domain name.
 
-## 🚀 Features
+##  Features
 
 - **Target Resolution:** Accepts IP addresses and domain names.
 - **Single Port Scanning:** Scans a specific TCP port.
@@ -11,13 +11,13 @@ A Python-based TCP Port Scanner developed using Python's built-in Socket library
 - **Input Validation:** Handles invalid IP addresses, port numbers, and user inputs.
 - **Connection Timeout:** Uses socket timeout to avoid waiting indefinitely.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python 3
 - Socket Programming
 - TCP/IP Networking
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 jb-python-tcp-port-scanner/
@@ -29,7 +29,7 @@ jb-python-tcp-port-scanner/
 └── .gitignore
 ```
 
-## ⚙️ Installation
+##  Installation
 
 **1. Clone the repository**
 
@@ -49,7 +49,7 @@ cd jb-python-tcp-port-scanner
 python3 port_scanner.py
 ```
 
-## 💻 Usage
+##  Usage
 
 After running the program, enter the target IP address or domain name.
 
@@ -80,13 +80,13 @@ Starting scan...
 [OPEN] Port 80 is open on 127.0.0.1
 ```
 
-## 📦 Requirements
+##  Requirements
 
 This project uses Python's built-in `socket` library.
 
 No external Python packages are required.
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 This project demonstrates practical knowledge of:
 
@@ -96,13 +96,13 @@ This project demonstrates practical knowledge of:
 - Port Scanning Fundamentals
 - Basic Network Reconnaissance
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This tool is developed for educational purposes and authorized network security testing only.
 
 Only scan systems and networks for which you have explicit permission.
 
-## 👨‍💻 Author
+##  Author
 
 **Jose Bose**
 
